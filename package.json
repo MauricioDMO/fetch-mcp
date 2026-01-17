@@ -1,5 +1,7 @@
 {
   "name": "fetch-mcp",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server that provides capabilities to fetch web resources using various HTTP methods.",
   "module": "./src/index.ts",
   "type": "module",
   "scripts": {
@@ -7,7 +9,33 @@
     "build": "bun build src/index.ts --outdir dist --target node",
     "start": "bun dist/index.js"
   },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "dist/**/*"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "fetch",
+    "http",
+    "api",
+    "typescript",
+    "bun"
+  ],
+  "main": "dist/index.js",
   "bin": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MauricioDMO/fetch-mcp.git"
+  },
+  "author": "Mauricio Martinez <mauriciodmoprogrammer@gmail.com> (https://mauriciodmo.com)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/MauricioDMO/fetch-mcp/issues"
+  },
+  "homepage": "https://github.com/MauricioDMO/fetch-mcp#readme",
   "devDependencies": {
     "@mcp-use/inspector": "^0.15.3",
     "@types/bun": "latest"

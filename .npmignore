@@ -1,0 +1,29 @@
+# Source files
+src/
+tsconfig.json
+bun.lockb
+bun.lock
+
+# Test files
+tests/
+*.test.ts
+*.spec.ts
+
+# Configuration files
+.editorconfig
+.prettierrc
+.eslintrc.js
+
+# Local environment files
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-debug.log*
+
+# Git
+.git/
+.gitignore
