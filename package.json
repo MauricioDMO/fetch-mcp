@@ -1,5 +1,5 @@
 {
-  "name": "fetch-mcp",
+  "name": "@mauriciodmo/fetch-mcp",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server that provides capabilities to fetch web resources using various HTTP methods.",
   "module": "./src/index.ts",
@@ -25,7 +25,12 @@
     "bun"
   ],
   "main": "dist/index.js",
-  "bin": "dist/index.js",
+  "bin": {
+    "fetch-mcp": "./dist/index.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MauricioDMO/fetch-mcp.git"
